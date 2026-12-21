@@ -9,6 +9,16 @@ PrismoWerks builds connected, practical apps for everyday life, from organizing 
 | [**Kuche**](https://github.com/PrismoWerks/Kuche#readme) | Plan meals, save recipes, track groceries and prepare pickup lists. | Project page · private development | [Releases](https://github.com/PrismoWerks/Kuche/releases) |
 | [**PrismoCade**](https://github.com/PrismoWerks/Prismocade#readme) | A retro pixel-art arcade with original games, computer stations, TV and music. | Project page · private development | [Releases](https://github.com/PrismoWerks/Prismocade/releases) |
 
+## Product previews
+
+| [Home](https://github.com/PrismoWerks/Home#readme) · illustrative concept | [Together](https://github.com/PrismoWerks/Together#readme) · public source demo |
+| --- | --- |
+| [![Home concept](https://raw.githubusercontent.com/PrismoWerks/Home/main/docs/screenshots/overview.png)](https://github.com/PrismoWerks/Home#preview) | [![Together demo](https://raw.githubusercontent.com/PrismoWerks/Together/main/docs/screenshots/overview.png)](https://github.com/PrismoWerks/Together#preview) |
+| **[Kuche](https://github.com/PrismoWerks/Kuche#readme) · development preview** | **[PrismoCade](https://github.com/PrismoWerks/Prismocade#readme) · development preview** |
+| [![Küche demo](https://raw.githubusercontent.com/PrismoWerks/Kuche/main/docs/screenshots/overview.png)](https://github.com/PrismoWerks/Kuche#preview) | [![PrismoCade game](https://raw.githubusercontent.com/PrismoWerks/Prismocade/main/docs/screenshots/overview.png)](https://github.com/PrismoWerks/Prismocade#preview) |
+
+All previews use fictional example data or an isolated development profile.
+
 ## Getting started
 
 1. Explore a project's README for its features, development status and previews.
