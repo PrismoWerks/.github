@@ -14,10 +14,12 @@ PrismoWerks builds connected, practical apps for everyday life, from organizing 
 | [Home](https://github.com/PrismoWerks/Home#readme) · illustrative concept | [Together](https://github.com/PrismoWerks/Together#readme) · public source demo |
 | --- | --- |
 | [![Home concept](https://raw.githubusercontent.com/PrismoWerks/Home/main/docs/screenshots/overview.png)](https://github.com/PrismoWerks/Home#preview) | [![Together demo](https://raw.githubusercontent.com/PrismoWerks/Together/main/docs/screenshots/overview.png)](https://github.com/PrismoWerks/Together#preview) |
+| [![Home request review concept](https://raw.githubusercontent.com/PrismoWerks/Home/main/docs/screenshots/review-request.png)](https://github.com/PrismoWerks/Home#more-screenshots) | [![Together scheduling preview](https://raw.githubusercontent.com/PrismoWerks/Together/main/docs/screenshots/overnight-rotation.png)](https://github.com/PrismoWerks/Together#more-screenshots) |
 | **[Kuche](https://github.com/PrismoWerks/Kuche#readme) · development preview** | **[PrismoCade](https://github.com/PrismoWerks/Prismocade#readme) · development preview** |
 | [![Küche demo](https://raw.githubusercontent.com/PrismoWerks/Kuche/main/docs/screenshots/overview.png)](https://github.com/PrismoWerks/Kuche#preview) | [![PrismoCade game](https://raw.githubusercontent.com/PrismoWerks/Prismocade/main/docs/screenshots/overview.png)](https://github.com/PrismoWerks/Prismocade#preview) |
+| [![Küche weekly menu](https://raw.githubusercontent.com/PrismoWerks/Kuche/main/docs/screenshots/weekly-menu.png)](https://github.com/PrismoWerks/Kuche#more-screenshots) | [![PrismoCade graphing calculator](https://raw.githubusercontent.com/PrismoWerks/Prismocade/main/docs/screenshots/graphing-calculator.png)](https://github.com/PrismoWerks/Prismocade#more-screenshots) |
 
-All previews use fictional example data or an isolated development profile.
+All previews use fictional example data or an isolated development profile. Each product README includes an expanded screenshot gallery.
 
 ## Getting started
 
