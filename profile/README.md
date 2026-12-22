@@ -1,30 +1,42 @@
 # PrismoWerks
 
-PrismoWerks builds connected, practical apps for everyday life, from organizing your household to unwinding in a virtual arcade. Home brings the product family together in one desktop window.
+PrismoWerks builds connected, practical apps for everyday life, from organizing your household to unwinding in a virtual arcade. Home brings the five-product family together in one desktop window.
+
+[Explore PrismoWerks](https://prismowerks.github.io/Home/) · [Try the fictional interactive demo](https://prismowerks.github.io/Home/demo/index.html)
 
 | Project | What it does | Current availability | Downloads |
 | --- | --- | --- | --- |
 | [**Home**](https://github.com/PrismoWerks/Home#readme) | Your desktop command station for Prismo apps and everyday information. | Project page · private development | [Releases](https://github.com/PrismoWerks/Home/releases) |
 | [**Together**](https://github.com/PrismoWerks/Together#readme) | Shared family schedules, plans, decisions and communication. | Public source preview · fictional demo | [Releases](https://github.com/PrismoWerks/Together/releases) |
-| [**Kuche**](https://github.com/PrismoWerks/Kuche#readme) | Plan meals, save recipes, track groceries and prepare pickup lists. | Project page · private development | [Releases](https://github.com/PrismoWerks/Kuche/releases) |
-| [**PrismoCade**](https://github.com/PrismoWerks/Prismocade#readme) | A retro pixel-art arcade with original games, computer stations, TV and music. | Project page · private development | [Releases](https://github.com/PrismoWerks/Prismocade/releases) |
+| [**Küche**](https://github.com/PrismoWerks/Kuche#readme) | Plan meals, save recipes, track groceries and prepare pickup lists. | Project page · private development | [Releases](https://github.com/PrismoWerks/Kuche/releases) |
+| [**Prismo Kids**](https://github.com/PrismoWerks/Kids#readme) | Parent-managed treehouse for play, stories and STEM discovery, including the Inventor City prototype. | Project page · private development | [Releases](https://github.com/PrismoWerks/Kids/releases) |
+| [**Prismocade**](https://github.com/PrismoWerks/Prismocade#readme) | A retro pixel-art arcade with original games, computer stations, TV and music. | Project page · private development | [Releases](https://github.com/PrismoWerks/Prismocade/releases) |
 
 ## Product previews
 
-| [Home](https://github.com/PrismoWerks/Home#readme) · illustrative concept | [Together](https://github.com/PrismoWerks/Together#readme) · public source demo |
+Explore the five experiences in a consistent fictional household. These screenshots are illustrations of the product demo, not installable releases.
+
+| [Home](https://prismowerks.github.io/Home/home.html) | [Together](https://prismowerks.github.io/Home/together.html) |
 | --- | --- |
-| [![Home concept](https://raw.githubusercontent.com/PrismoWerks/Home/main/docs/screenshots/overview.png)](https://github.com/PrismoWerks/Home#preview) | [![Together demo](https://raw.githubusercontent.com/PrismoWerks/Together/main/docs/screenshots/overview.png)](https://github.com/PrismoWerks/Together#preview) |
-| [![Home request review concept](https://raw.githubusercontent.com/PrismoWerks/Home/main/docs/screenshots/review-request.png)](https://github.com/PrismoWerks/Home#more-screenshots) | [![Together scheduling preview](https://raw.githubusercontent.com/PrismoWerks/Together/main/docs/screenshots/overnight-rotation.png)](https://github.com/PrismoWerks/Together#more-screenshots) |
-| **[Kuche](https://github.com/PrismoWerks/Kuche#readme) · development preview** | **[PrismoCade](https://github.com/PrismoWerks/Prismocade#readme) · development preview** |
-| [![Küche demo](https://raw.githubusercontent.com/PrismoWerks/Kuche/main/docs/screenshots/overview.png)](https://github.com/PrismoWerks/Kuche#preview) | [![PrismoCade game](https://raw.githubusercontent.com/PrismoWerks/Prismocade/main/docs/screenshots/overview.png)](https://github.com/PrismoWerks/Prismocade#preview) |
-| [![Küche weekly menu](https://raw.githubusercontent.com/PrismoWerks/Kuche/main/docs/screenshots/weekly-menu.png)](https://github.com/PrismoWerks/Kuche#more-screenshots) | [![PrismoCade graphing calculator](https://raw.githubusercontent.com/PrismoWerks/Prismocade/main/docs/screenshots/graphing-calculator.png)](https://github.com/PrismoWerks/Prismocade#more-screenshots) |
+| [![Home dashboard with a fictional agenda and Kids module](https://raw.githubusercontent.com/PrismoWerks/Home/main/docs/screenshots/home.png)](https://prismowerks.github.io/Home/home.html) | [![Together weekly calendar and shared plans](https://raw.githubusercontent.com/PrismoWerks/Home/main/docs/screenshots/together.png)](https://prismowerks.github.io/Home/together.html) |
+| **[Küche](https://prismowerks.github.io/Home/kuche.html)** | **[Prismocade](https://prismowerks.github.io/Home/prismocade.html)** |
+| [![Küche meal planner and shopping list](https://raw.githubusercontent.com/PrismoWerks/Home/main/docs/screenshots/kuche.png)](https://prismowerks.github.io/Home/kuche.html) | [![Prismocade arcade and entertainment lounge](https://raw.githubusercontent.com/PrismoWerks/Home/main/docs/screenshots/prismocade.png)](https://prismowerks.github.io/Home/prismocade.html) |
+
+### [Prismo Kids](https://github.com/PrismoWerks/Kids#readme) · development preview
+
+| [Treehouse](https://prismowerks.github.io/Home/kids.html) | [Inventor City](https://github.com/PrismoWerks/Kids#inventor-city--build-a-little-world) |
+| --- | --- |
+| [![Prismo Kids illustrated treehouse with station controls](https://raw.githubusercontent.com/PrismoWerks/Kids/main/docs/screenshots/overview.png)](https://prismowerks.github.io/Home/kids.html) | [![Inventor City prototype town construction and machines](https://raw.githubusercontent.com/PrismoWerks/Kids/main/docs/screenshots/inventor-city-build.png)](https://github.com/PrismoWerks/Kids#inventor-city--build-a-little-world) |
+| [![Inventor City robot customization](https://raw.githubusercontent.com/PrismoWerks/Kids/main/docs/screenshots/inventor-city-robot.png)](https://github.com/PrismoWerks/Kids#inventor-city--build-a-little-world) | [![Inventor City cooking and recipes](https://raw.githubusercontent.com/PrismoWerks/Kids/main/docs/screenshots/inventor-city-kitchen.png)](https://github.com/PrismoWerks/Kids#inventor-city--build-a-little-world) |
+
+The treehouse is an illustrative ecosystem preview. The Inventor City images are existing captures of an isolated, fictional development prototype, not a released game.
 
 All previews use fictional example data or an isolated development profile. Each product README includes an expanded screenshot gallery.
 
 ## Getting started
 
 1. Explore a project's README for its features, development status and previews.
-2. Try Together's standalone demo with fictional sample data if you want to explore the current public source.
+2. Explore the [interactive ecosystem demo](https://prismowerks.github.io/Home/demo/index.html) or try Together's standalone demo with fictional sample data if you want to explore public source.
 3. Follow the Releases pages for tested installers and setup guides. Packaged public betas are still being prepared.
 
 ## Privacy and development
