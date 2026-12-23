@@ -11,7 +11,7 @@ PrismoWerks builds connected, practical apps for everyday life, from organizing 
 | [**Küche**](https://github.com/PrismoWerks/Kuche#readme) | Plan meals, save recipes, track groceries and prepare pickup lists. | Project page · private development | [Releases](https://github.com/PrismoWerks/Kuche/releases) |
 | [**Prismo Kids**](https://github.com/PrismoWerks/Kids#readme) | Parent-managed treehouse for play, stories and STEM discovery, including the Inventor City prototype. | Project page · private development | [Releases](https://github.com/PrismoWerks/Kids/releases) |
 | [**Prismocade**](https://github.com/PrismoWerks/Prismocade#readme) | A retro pixel-art arcade with original games, computer stations, TV and music. | Project page · private development | [Releases](https://github.com/PrismoWerks/Prismocade/releases) |
-| [**Dollar Bills**](https://github.com/PrismoWerks/Dollar-Bills#readme) | Monitor bank accounts, credit, spending, investments and retirement wealth from a dedicated Home dock entry. | Project page · private development | [Releases](https://github.com/PrismoWerks/Dollar-Bills/releases) |
+| <img src="https://raw.githubusercontent.com/PrismoWerks/Dollar-Bills/main/assets/dollar-bills.svg" width="24" alt=""> [**Dollar Bills**](https://github.com/PrismoWerks/Dollar-Bills#readme) | Monitor bank accounts, credit, spending, investments and retirement wealth from a dedicated Home dock entry. | Project page · private development | [Releases](https://github.com/PrismoWerks/Dollar-Bills/releases) |
 
 ## Product previews
 
@@ -34,7 +34,7 @@ The treehouse is an illustrative ecosystem preview. The Inventor City images are
 
 All previews use fictional example data or an isolated development profile. Each product README includes an expanded screenshot gallery.
 
-### [Dollar Bills](https://prismowerks.github.io/Home/dollar-bills.html) · product preview
+### <img src="https://raw.githubusercontent.com/PrismoWerks/Dollar-Bills/main/assets/dollar-bills.svg" width="40" alt=""> [Dollar Bills](https://prismowerks.github.io/Home/dollar-bills.html) · product preview
 
 [![Dollar Bills illustrative overview with fictional financial records](https://raw.githubusercontent.com/PrismoWerks/Home/main/docs/screenshots/dollar-bills.png)](https://prismowerks.github.io/Home/dollar-bills.html)
 
