@@ -1,6 +1,6 @@
 # PrismoWerks
 
-PrismoWerks builds connected, practical apps for everyday life, from organizing your household to unwinding in a virtual arcade. Home brings the product family together in one desktop window.
+PrismoWerks builds connected, practical apps for everyday life, from organizing your household to unwinding in a virtual arcade. Home brings the product family together in one desktop window with a customizable floating dock.
 
 [Explore PrismoWerks](https://prismowerks.github.io/Home/) · [Try the fictional interactive demo](https://prismowerks.github.io/Home/demo/index.html)
 
@@ -11,7 +11,7 @@ PrismoWerks builds connected, practical apps for everyday life, from organizing 
 | [**Küche**](https://github.com/PrismoWerks/Kuche#readme) | Plan meals, save recipes, track groceries and prepare pickup lists. | Project page · private development | [Releases](https://github.com/PrismoWerks/Kuche/releases) |
 | [**Prismo Kids**](https://github.com/PrismoWerks/Kids#readme) | Parent-managed treehouse for play, stories and STEM discovery, including the Inventor City prototype. | Project page · private development | [Releases](https://github.com/PrismoWerks/Kids/releases) |
 | [**Prismocade**](https://github.com/PrismoWerks/Prismocade#readme) | A retro pixel-art arcade with original games, computer stations, TV and music. | Project page · private development | [Releases](https://github.com/PrismoWerks/Prismocade/releases) |
-| [**Dollar Bills**](https://github.com/PrismoWerks/Dollar-Bills#readme) | Monitor bank accounts, credit, spending, investments and retirement wealth. | Project page · private development | [Releases](https://github.com/PrismoWerks/Dollar-Bills/releases) |
+| [**Dollar Bills**](https://github.com/PrismoWerks/Dollar-Bills#readme) | Monitor bank accounts, credit, spending, investments and retirement wealth from a dedicated Home dock entry. | Project page · private development | [Releases](https://github.com/PrismoWerks/Dollar-Bills/releases) |
 
 ## Product previews
 
@@ -33,6 +33,12 @@ Explore the illustrated experiences in a consistent fictional household. These s
 The treehouse is an illustrative ecosystem preview. The Inventor City images are existing captures of an isolated, fictional development prototype, not a released game.
 
 All previews use fictional example data or an isolated development profile. Each product README includes an expanded screenshot gallery.
+
+### [Dollar Bills](https://prismowerks.github.io/Home/dollar-bills.html) · product preview
+
+[![Dollar Bills illustrative overview with fictional financial records](https://raw.githubusercontent.com/PrismoWerks/Home/main/docs/screenshots/dollar-bills.png)](https://prismowerks.github.io/Home/dollar-bills.html)
+
+The Dollar Bills preview uses fictional balances and account activity.
 
 ## Getting started
 
